@@ -8,7 +8,7 @@ The purpose of this compendium is to analyse the `StimGate` cytokine-gating algo
 Run the following code from the project working directory:
 
 For more information, please contact:
-- `Miguel Rodo`, `miguel.rodo@uct.ac.za`
+- `Miguel Rodo`, `miguel.rodo@outlook.com`
 - `Thomas Scriba`, `thomas.scriba@uct.ac.za`
 
 ## Links
